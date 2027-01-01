@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "clean-copy-url",
+  "version": "1.0.0",
+  "description": "Lightweight, privacy-first browser extension that strips tracking parameters (UTM, fbclid, gclid, igshid, and more) from URLs when copying links.",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "contextMenus",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Copy clean URL"
+  }
+}
